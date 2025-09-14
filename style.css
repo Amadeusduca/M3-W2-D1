@@ -1,0 +1,32 @@
+body {
+    font-family: "Share Tech Mono", monospace;
+}
+.bg-dark-red {
+    background-color: rgb(133, 6, 6);
+}
+.dimension-img {
+    width: 50px;
+    height: 50px;
+}
+.arrow-left {
+    width: 80px;
+    height: 80px;
+    transform: rotate(180deg);
+    cursor: pointer;
+}
+.arrow-right {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+}
+.sec-cards .row {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+.card {
+    max-height: 450px;
+    max-width: 250px;
+}
+.hidden {
+    display: none !important; 
+}
